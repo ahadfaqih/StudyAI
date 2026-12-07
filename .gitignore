@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+.env
+.env.*
+.streamlit/secrets.toml
+app_backup.py
+app_v1.py
+app_before_ui.py
+*.pdf
+StudyAI_Results.md
